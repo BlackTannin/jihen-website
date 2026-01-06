@@ -1,0 +1,1001 @@
+/* 基础样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: #202124;
+}
+
+.website-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #fff;
+}
+
+/* 英雄区域 + 头部导航 */
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    z-index: 1;
+    transform: scale(1);
+    will-change: transform;
+}
+
+/* 头部导航 */
+.website-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: transparent;
+    z-index: 1000;
+    padding: 0;
+    width: 100%;
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    height: 40px;
+    width: auto;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-link {
+    color: #00819c;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #00819c;
+    opacity: 0.8;
+}
+
+/* 合作伙伴 */
+.partners-section {
+    padding: 70px 40px;
+    background: #fff;
+    border-top: 1px solid #e0e0e0;
+}
+
+.partners-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0;
+}
+
+.partner-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    height: 50px;
+    flex-shrink: 0;
+}
+
+.partner-logo {
+    max-width: 120px;
+    max-height: 40px;
+    height: auto;
+    width: auto;
+    object-fit: contain;
+    transition: opacity 0.3s ease;
+    display: block;
+}
+
+.partner-logo:hover {
+    opacity: 0.8;
+}
+
+.partner-divider {
+    width: 1px;
+    height: 30px;
+    background: #9c27b0;
+    margin: 0 10px;
+    flex-shrink: 0;
+    align-self: center;
+}
+
+/* 全球覆盖 */
+.global-section {
+    position: relative;
+    padding: 150px 40px;
+    min-height: 800px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.global-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 800px;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: #f8f9fa;
+    z-index: 1;
+}
+
+.global-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.global-content {
+    max-width: 800px;
+    margin-top: -500px;
+}
+
+.map-button-img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.map-button-img:hover {
+    opacity: 0.9;
+}
+
+/* 官网专用按钮样式 - 紫色 #6539c7 */
+.value-btn,
+.consult-btn,
+.contact-btn {
+    background: #6539c7 !important;
+    border: none;
+    border-color: #6539c7 !important;
+    color: #fff !important;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.contact-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.2) 30%,
+        rgba(255, 255, 255, 0.4) 50%,
+        rgba(255, 255, 255, 0.2) 70%,
+        transparent 100%
+    );
+    transform: translateX(-100%);
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.contact-btn:hover {
+    background: #5530a8 !important;
+    border-color: #5530a8 !important;
+    box-shadow: 0 4px 16px rgba(101, 57, 199, 0.4);
+}
+
+.contact-btn:hover::before {
+    transform: translateX(100%);
+}
+
+.contact-btn {
+    padding: 16px 48px;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+/* 服务部分 */
+.account-services-section {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.services-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+/* 行业解决方案 */
+.industry-solutions-section {
+    background: #fff;
+}
+
+.solutions-container {
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.solutions-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* 素材制作 */
+.material-section {
+    position: relative;
+    padding: 80px 40px;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.material-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+.material-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.dulizhan-button-img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+    margin-bottom: 40px;
+    display: inline-block;
+}
+
+.dulizhan-button-img:hover {
+    opacity: 0.9;
+}
+
+.section-title-center {
+    font-size: 36px;
+    font-weight: 700;
+    color: #6539c7;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.section-subtitle-center {
+    font-size: 18px;
+    color: #5f6368;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.material-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.material-card {
+    background: #fff;
+    border-radius: 12px;
+    text-align: left;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.material-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(101, 57, 199, 0.15);
+    border-color: rgba(101, 57, 199, 0.4);
+}
+
+.card-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+/* SEO优化 */
+.seo-section {
+    position: relative;
+    padding: 100px 40px;
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+.seo-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+.seo-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.seo-button-img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+    margin-bottom: 50px;
+    display: inline-block;
+}
+
+.seo-button-img:hover {
+    opacity: 0.9;
+}
+
+.seo-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.seo-card {
+    background: transparent;
+    border-radius: 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.seo-card:hover {
+    transform: translateY(-4px);
+}
+
+.seo-card-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    border-radius: 16px;
+}
+
+/* 统计数据 */
+.stats-section {
+    position: relative;
+    padding: 120px 40px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fafafa;
+}
+
+.stats-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    z-index: 1;
+    opacity: 0.6;
+}
+
+.stats-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 60px 0;
+}
+
+.stats-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.stats-slogan {
+    text-align: left;
+}
+
+.slogan-line {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+
+.slogan-purple {
+    color: #6539c7;
+}
+
+.slogan-orange {
+    color: #ff6b35;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.stat-item {
+    text-align: left;
+    padding: 0;
+    background: transparent;
+}
+
+.stat-number {
+    font-size: 64px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+
+.stat-purple {
+    color: #6539c7;
+}
+
+.stat-orange {
+    color: #ff6b35;
+}
+
+.stat-label {
+    font-size: 20px;
+    color: #202124;
+    font-weight: 500;
+}
+
+/* 客户案例 */
+.cases-section {
+    padding: 100px 40px;
+    background: #fff;
+}
+
+.cases-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cases-tabs {
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.cases-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #6539c7;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.case-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.tab-button {
+    font-size: 16px;
+    color: #999;
+    padding: 12px 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.tab-button:hover {
+    color: #ff6b35;
+}
+
+.tab-button.active {
+    color: #ff6b35;
+}
+
+.tab-button.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #ff6b35;
+}
+
+.case-study {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.case-image {
+    height: 400px;
+    background: #f5f5f5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.case-placeholder {
+    color: #999;
+    font-size: 18px;
+}
+
+.case-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #202124;
+    margin-bottom: 24px;
+}
+
+.case-description {
+    font-size: 16px;
+    color: #5f6368;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.case-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.case-stat {
+    text-align: center;
+    padding: 24px;
+    background: #f5f5f5;
+    border-radius: 12px;
+}
+
+.case-stat-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a73e8;
+    margin-bottom: 8px;
+}
+
+.case-stat-label {
+    font-size: 14px;
+    color: #5f6368;
+}
+
+/* 优势部分 */
+.advantages-section {
+    padding: 100px 40px;
+    background: #f8f9fa;
+}
+
+.advantages-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    margin-top: 60px;
+}
+
+.advantage-card {
+    padding: 0;
+    background: #fff;
+    border-radius: 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(101, 57, 199, 0.2);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.advantage-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(101, 57, 199, 0.15);
+    border-color: rgba(101, 57, 199, 0.4);
+}
+
+.advantage-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* 页脚 */
+.website-footer {
+    position: relative;
+    padding: 80px 40px;
+    background: #1a73e8;
+    text-align: center;
+    overflow: hidden;
+}
+
+.website-footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('../images/lxwm-bg2.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    opacity: 0.3;
+    z-index: 1;
+}
+
+.website-footer .footer-container {
+    position: relative;
+    z-index: 2;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 响应式设计 */
+@media (max-width: 1024px) {
+    .header-container {
+        padding: 20px 50px;
+    }
+
+    .global-container,
+    .case-study {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-content {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .stats-slogan {
+        text-align: center;
+    }
+
+    .slogan-line {
+        font-size: 42px;
+    }
+
+    .stat-number {
+        font-size: 48px;
+    }
+
+    .stat-item {
+        text-align: center;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .advantages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-section {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-bg {
+        background-position: center center;
+    }
+
+    .website-header {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+    }
+
+    .header-container {
+        padding: 20px 40px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .logo-section {
+        justify-content: center;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+
+    .hero-bg {
+        background-position: center center;
+        background-size: cover;
+    }
+
+    .website-header {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+    }
+
+    .header-container {
+        padding: 20px 30px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .logo-section {
+        justify-content: center;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 12px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+    .section-title-center {
+        font-size: 28px;
+    }
+
+    .material-cards,
+    .seo-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .stats-slogan {
+        text-align: center;
+    }
+
+    .slogan-line {
+        font-size: 36px;
+    }
+
+    .stat-number {
+        font-size: 40px;
+    }
+
+    .stat-label {
+        font-size: 18px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .advantages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .partners-container {
+        gap: 10px;
+    }
+
+    .partner-item {
+        padding: 0 15px;
+    }
+
+    .partner-divider {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-bg {
+        background-position: center center;
+    }
+
+    .website-header {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+    }
+
+    .header-container {
+        padding: 15px 20px;
+        gap: 15px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .logo-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        justify-content: center;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .partners-section {
+        padding: 60px 20px;
+    }
+
+    .partner-item {
+        padding: 8px 10px;
+    }
+
+    .partner-logo {
+        max-width: 100px;
+        max-height: 35px;
+    }
+}
+
